@@ -36,7 +36,7 @@ export const loginUser = async ({ email, password }) => {
   }
 
   const user = findUserByEmail(normalizedEmail);
-  // comment added
+
   if (!user) {
     throw new Error("Invalid credentials");
   }
